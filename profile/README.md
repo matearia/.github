@@ -1,51 +1,73 @@
 <div align="center">
 
-# HAMMES · Matearia Hammes
+# HAMMES
+### MATEARIA · CULTURA DO MATE · COMÉRCIO DIGITAL
 
-**Curadoria de acessórios para chimarrão, com identidade regional e apresentação cuidadosa.**
+**Tradição com identidade. Curadoria com propósito. Tecnologia própria.**
 
-[mateariahammes.com](https://mateariahammes.com) · loja em preparação
+Matearia Hammes é uma marca independente dedicada à cultura do mate e à seleção criteriosa de acessórios para chimarrão.
+
+[Site oficial](https://mateariahammes.com)
 
 </div>
 
 ---
 
-### Quem somos
+## A marca
 
-A Matearia Hammes é uma matearia que reúne poucos produtos ligados ao chimarrão e à cultura
-gaúcha, escolhidos pela qualidade, pela apresentação e pela utilidade no dia a dia. Nosso foco está
-no Rio Grande do Sul, e vendemos para todo o Brasil.
+A Matearia Hammes nasce da valorização da cultura do mate e da vontade de apresentar seus produtos com identidade, consistência e atenção aos detalhes.
 
-### No que acreditamos
+Com raízes no Rio Grande do Sul e visão de alcance nacional, desenvolvemos uma operação comercial orientada por curadoria, apresentação de produto, atendimento responsável e experiência de compra.
 
-| | |
+Nosso modelo é baseado em um catálogo enxuto e selecionado. Trabalhamos com produtos de terceiros e não reivindicamos fabricação própria ou exclusividade sem comprovação.
+
+## Nosso posicionamento
+
+| Pilar | Compromisso |
 |---|---|
-| **Tradição** | Ligação verdadeira com a cultura do chimarrão, sem caricatura. |
-| **Curadoria** | Catálogo curto, com informações completas sobre cada item. |
-| **Experiência** | Compra, embalagem e atendimento que combinam entre si. |
-| **Confiança** | Informações claras, procedência conhecida e pós-venda responsável. |
+| **Tradição** | Respeitar a cultura do chimarrão e suas raízes, sem recorrer a estereótipos. |
+| **Curadoria** | Selecionar produtos considerando qualidade, utilidade, apresentação e procedência. |
+| **Identidade** | Construir uma marca reconhecível, consistente e cuidadosa em cada ponto de contato. |
+| **Experiência** | Integrar vitrine, compra, embalagem e atendimento em uma jornada coerente. |
+| **Confiança** | Comunicar com clareza preços, características, disponibilidade, prazos e condições. |
 
-### Como construímos
+## Tecnologia e operação
 
-A loja da Matearia Hammes é uma plataforma própria, desenvolvida e mantida aqui. Alguns
-princípios que valem para todo o nosso código:
+A tecnologia é parte da estrutura do negócio. Estamos desenvolvendo uma plataforma própria para sustentar a operação digital da Matearia Hammes, com foco em autonomia, integração e evolução contínua.
 
-- **Segurança desde o início.** Permissões por função, autenticação em dois fatores no painel,
-  auditoria imutável das ações críticas e segredos fora do código.
-- **Dados mínimos.** Pedimos dos clientes só o necessário para vender e entregar, e nunca
-  armazenamos número de cartão.
-- **Nada inventado.** Produto, preço, prazo e disponibilidade aparecem na loja somente depois de
-  conferidos.
-- **Testado antes de publicar.** Cada mudança passa por testes automatizados antes de ir para a
-  loja.
+A arquitetura contempla áreas como:
 
-### Segurança
+- **Comércio digital:** catálogo, vitrine, carrinho, checkout e pedidos.
+- **Gestão operacional:** estoque, compras, fornecedores e expedição.
+- **Administração:** usuários, permissões, auditoria e indicadores.
+- **Relacionamento:** estrutura para atendimento e integração de canais.
+- **Evolução tecnológica:** arquitetura modular, documentação e testes.
 
-Encontrou uma vulnerabilidade em algo nosso? Siga a nossa [política de segurança](https://github.com/matearia/.github/blob/main/SECURITY.md)
-e use o relato privado. Por favor, não abra issue pública.
+A plataforma encontra-se em desenvolvimento. Integrações com provedores externos, pagamentos e canais dependem de homologação e contratação; recursos simulados não são apresentados como serviços operacionais.
+
+## Princípios de trabalho
+
+- **Responsabilidade:** não anunciar funcionalidades, produtos ou condições que ainda não estejam validados.
+- **Segurança:** tratar autenticação, permissões, proteção de dados e auditoria como requisitos de projeto.
+- **Transparência:** distinguir entregas concluídas, recursos em desenvolvimento e planos futuros.
+- **Consistência:** manter documentação, decisões e implementação alinhadas.
+- **Evolução sustentável:** priorizar uma base confiável antes de ampliar a operação.
+
+## Presença e contato
+
+A presença comercial da Matearia Hammes será construída principalmente por seus canais oficiais e pela plataforma digital própria.
+
+- **Website:** [mateariahammes.com](https://mateariahammes.com)
+- **GitHub:** [github.com/matearia](https://github.com/matearia)
 
 ---
 
 <div align="center">
-<sub>© Matearia Hammes. Marca, textos e imagens: todos os direitos reservados.</sub>
+
+**HAMMES · MATEARIA**
+
+<sub>Identidade, cultura e comércio em constante desenvolvimento.</sub>
+
+<sub>© Matearia Hammes. Todos os direitos reservados.</sub>
+
 </div>
