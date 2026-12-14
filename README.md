@@ -1,13 +1,24 @@
-# matearia/.github
+# HAMMES · Matearia Hammes
 
-Arquivos públicos da organização **Matearia Hammes** no GitHub:
+Este repositório reúne os arquivos públicos institucionais da organização **Matearia Hammes** no GitHub.
 
-| Arquivo | Para que serve |
+A organização representa a presença técnica e documental de uma marca independente dedicada à cultura do mate, à curadoria de acessórios para chimarrão e ao desenvolvimento de uma operação de comércio digital com tecnologia própria.
+
+## Arquivos
+
+| Caminho | Finalidade |
 |---|---|
-| [`profile/README.md`](profile/README.md) | Apresentação exibida em [github.com/matearia](https://github.com/matearia) |
-| [`SECURITY.md`](SECURITY.md) | Como relatar vulnerabilidades (vale para toda a organização) |
+| [`profile/README.md`](profile/README.md) | Apresentação institucional exibida na página da organização. |
+| [`SECURITY.md`](SECURITY.md) | Orientações para comunicação responsável de vulnerabilidades. |
 
-O conteúdo segue o posicionamento e o tom de voz da marca. Não publique aqui produtos, preços,
-fornecedores ou detalhes de infraestrutura.
+## Diretrizes editoriais
 
-© Matearia Hammes. Marca, textos e imagens: todos os direitos reservados.
+- Manter uma identidade institucional consistente com a marca HAMMES / Matearia Hammes.
+- Comunicar com clareza o posicionamento, o modelo comercial e o estágio real de desenvolvimento.
+- Não apresentar planos, protótipos ou integrações simuladas como serviços em produção.
+- Não publicar informações confidenciais, credenciais, dados de clientes, fornecedores ou detalhes operacionais sensíveis.
+- Não anunciar fabricação própria, exclusividade ou certificações sem comprovação.
+
+O conteúdo público deve transmitir seriedade por meio de clareza, consistência e transparência — não por promessas exageradas.
+
+© Matearia Hammes. Todos os direitos reservados.
